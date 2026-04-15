@@ -1,0 +1,13 @@
+export { default as Navbar } from "./Navbar";
+export { default as Footer } from "./Footer";
+export { default as ProductCard } from "./ProductCard";
+export { default as HeroSection } from "./HeroSection";
+export { default as CategorySection } from "./CategorySection";
+export { default as SpecsTable } from "./SpecsTable";
+export { default as ComparisonTable } from "./ComparisonTable";
+export { default as CatalogueClient } from "./CatalogueClient";
+export { default as EcosystemSection } from "./EcosystemSection";
+export { default as NewProductsSection } from "./NewProductsSection";
+export { default as CategoryGrid } from "./CategoryGrid";
+export { default as FaqAccordion } from "./FaqAccordion";
+export { default as ProductVariantSelector } from "./ProductVariantSelector";
